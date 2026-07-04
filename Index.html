@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Form Input Layanan Mahasiswa</h2>
+
+    <form id="dataForm">
+
+        <label>Nama</label>
+        <input type="text" id="nama" required>
+
+        <label>NIM</label>
+        <input type="text" id="nim" required>
+
+        <label>Jenis Layanan</label>
+        <select id="layanan">
+            <option>Surat Aktif Kuliah</option>
+            <option>KRS</option>
+            <option>Transkrip Nilai</option>
+            <option>Beasiswa</option>
+        </select>
+
+        <label>Keterangan</label>
+        <textarea id="keterangan"></textarea>
+
+        <button type="submit">Simpan Data</button>
+
+    </form>
+
+    <a href="tabel.html">
+        <button class="lihat">Lihat Data</button>
+    </a>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
